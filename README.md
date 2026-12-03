@@ -30,8 +30,8 @@ These projects simulate real business problems — messy sales data, inconsisten
 - Pivot Tables
 
 ## Files in this Repo
-- `Dashboard.png` — Interactive dashboard
-- `Excel Sales Project.xlsx` — Original raw data
+- `Sales Dashboard.png` — Interactive dashboard
+- `Sales Analysis Project.xlsx` — Original raw data
 - `Cleaned Data.xlsx` — Cleaned dataset ready for analysis
 
 ## What I Learned
