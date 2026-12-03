@@ -3,7 +3,7 @@
 A collection of hands-on Excel projects focused on turning raw business data into clean, visual, and decision-ready insights.
 
 ## Overview
-These projects simulate real business problems — messy sales data, inconsistent dates, duplicates, and no clear reporting. I cleaned the data, built formulas and Pivot Tables, and created interactive dashboards that answer key business questions at a glance.
+These projects simulate real business problems — messy sales data, inconsistent dates, duplicates and no clear reporting. I cleaned the data, built formulas and Pivot Tables, and created interactive dashboards that answer key business questions at a glance.
 
 ## Projects Included
 
@@ -30,14 +30,9 @@ These projects simulate real business problems — messy sales data, inconsisten
 - Pivot Tables
 
 ## Files in this Repo
-- `Sales Dashboard.xlsx` — Interactive dashboard
-- `Sales Data (Raw).xlsx` — Original raw data
+- `Dashboard.png` — Interactive dashboard
+- `Excel Sales Project.xlsx` — Original raw data
 - `Cleaned Data.xlsx` — Cleaned dataset ready for analysis
 
 ## What I Learned
-How to go from raw, messy data to a dashboard a manager can actually use — without code. Excel is still one of the fastest tools for business reporting when it's structured well.
-
-## Contact
-Prosper Chukwuma — Data Analyst
-- LinkedIn: https://linkedin.com/in/prosperchukwuma
-- Email: prosperchukwuma@gmail.com
+How to go from raw, messy data to a dashboard a manager can actually use. Excel is still one of the fastest tools for business analysis and reporting when it's structured well.
