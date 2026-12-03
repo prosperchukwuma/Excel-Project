@@ -31,8 +31,7 @@ These projects simulate real business problems — messy sales data, inconsisten
 
 ## Files in this Repo
 - `Sales Dashboard.png` — Interactive dashboard
-- `Sales Analysis Project.xlsx` — Original raw data
-- `Cleaned Data.xlsx` — Cleaned dataset ready for analysis
+- `Sales Analysis Project.xlsx` — Original raw data , Cleaned dataset ready for analysis
 
 ## What I Learned
 How to go from raw, messy data to a dashboard a manager can actually use. Excel is still one of the fastest tools for business analysis and reporting when it's structured well.
